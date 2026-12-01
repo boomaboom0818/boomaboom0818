@@ -1,1 +1,1 @@
-<img src="https://media1.tenor.com/m/I1AiYqwackwAAAAd/my-quant-my-quantitative.gif" width="600">
+<img src="https://media1.tenor.com/m/I1AiYqwackwAAAAd/my-quant-my-quantitative.gif" width="900">
