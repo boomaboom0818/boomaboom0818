@@ -1,5 +1,4 @@
-## Hi there 👋
-
+<div class="tenor-gif-embed" data-postid="2544571596653883980" data-share-method="host" data-aspect-ratio="1.71724" data-width="100%"><a href="https://tenor.com/view/my-quant-my-quantitative-gif-2544571596653883980">My Quant My Quantitative GIF</a>from <a href="https://tenor.com/search/my+quant-gifs">My Quant GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
 <!--
 **boomaboom0818/boomaboom0818** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
